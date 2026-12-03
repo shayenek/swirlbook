@@ -357,6 +357,12 @@ const themes = {
       ${vanillaPod('M128,536 C210,496 290,500 352,524', 9)}
       ${vanillaFlower(640, 516, 1.05, -8)}`,
   },
+  'milka-pralines': {
+    bg: '#b3a0c9', disc: '#e1d5eb', scoops: ['#b28568', '#bd9274', '#c69a7c'],
+    bowl: '#6f518d', bowlInner: '#593e73', stripe: '#f4e9dc',
+    texture: specks('#714b35', 28, 1, 2.5, 0.6),
+    front: () => chocShard(650, 520, 1, 18, '#714b35'),
+  },
   'caffe-latte': {
     bg: '#c6a78b', disc: '#ead4bb', scoops: ['#bd9070', '#c69b7c', '#cda584'],
     bowl: '#f5ebdd', bowlInner: '#dfc9b4', stripe: '#633c29',
