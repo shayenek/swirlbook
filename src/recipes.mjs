@@ -37,7 +37,7 @@ export const recipes = [
   },
   {
     slug: 'lotus',
-    rank: '02',
+    rank: '03',
     name: 'Lotus Biscoff',
     title: 'Lotus Biscoff',
     tag: 'Krem ciasteczkowy',
@@ -65,7 +65,7 @@ export const recipes = [
   },
   {
     slug: 'truskawkowe',
-    rank: '02',
+    rank: '03',
     name: 'Truskawkowe',
     title: 'Truskawkowe',
     tag: 'Owocowe',
@@ -90,7 +90,7 @@ export const recipes = [
   },
   {
     slug: 'oreo',
-    rank: '04',
+    rank: '05',
     name: 'Waniliowe z Oreo',
     title: 'Waniliowe z Oreo',
     tag: 'Mix-in',
@@ -118,7 +118,7 @@ export const recipes = [
   },
   {
     slug: 'mango',
-    rank: '05',
+    rank: '06',
     name: 'Mango & marakuja',
     title: 'Mango & marakuja Fruiti 2.0',
     tag: 'Owocowe · test 2.0',
@@ -146,7 +146,7 @@ export const recipes = [
   },
   {
     slug: 'wanilia',
-    rank: '06',
+    rank: '07',
     name: 'Waniliowe',
     title: 'Waniliowe',
     tag: 'Baza',
@@ -172,7 +172,7 @@ export const recipes = [
   },
   {
     slug: 'nutella',
-    rank: '07',
+    rank: '08',
     name: 'Nutella',
     title: 'Nutella',
     tag: 'Do dopracowania',
@@ -201,7 +201,7 @@ export const recipes = [
   },
   {
     slug: 'jogurtowe',
-    rank: '08',
+    rank: '09',
     name: 'Alpro Stracciatella',
     title: 'Jogurtowe Alpro Stracciatella',
     tag: 'Roślinne',
@@ -337,14 +337,14 @@ export const recipes = [
   },
   {
     slug: 'milka-pralines',
-    rank: '—',
+    rank: '02',
     name: 'Milka Pralines 1.1',
     title: 'Milka Pralines 1.1',
     tag: 'Pralinki Milka',
     type: 'cream',
-    score: null,
-    programs: ['Soft Serve', 'Ice Cream'],
-    mode: 'Soft Serve / Ice Cream',
+    score: 9,
+    programs: ['Soft Serve', 'Ice Cream', 'Re-spin'],
+    mode: 'Soft Serve / Ice Cream + Re-spin',
     lede: 'Mleczno-czekoladowe lody z pralinkami Milka i nutą orzechową.',
     ingredients: [
       ['110 g', 'pralinek Milka'],
@@ -358,10 +358,11 @@ export const recipes = [
       'Blenduj przez 45–60 sekund, aż baza będzie jednolita. Schłodź w lodówce.',
       'Przelej do pojemnika, nie przekraczając MAX FILL. Zamrażaj na płasko przez 24 godziny, bez mieszania.',
       'Wybierz tryb SOFT SERVE i program ICE CREAM.',
+      'W teście dodatkowe 30 sekund RE-SPIN dało idealną konsystencję. Przerywaj program tylko zgodnie z instrukcją urządzenia.',
     ],
-    noteTitle: 'Do przetestowania',
+    noteTitle: 'Sprawdzony przepis — 9/10',
     notes: [
-      'Przygotowane 3 grudnia 2026 r. Ocena czeka na degustację.',
+      'Przygotowane 3 grudnia 2026 r. Test z 5 grudnia: smak 9/10, idealna konsystencja po 30 sekundach RE-SPIN. Zachowaj proporcje.',
       'Baza ma około 490 g. Kaloryczność z rozmowy: około 932 kcal całości i 190 kcal/100 g (szacunek).',
       'Pralinki zawierają orzechy laskowe. Dokładnie zblenduj bazę, aby ograniczyć tłuste grudki.',
     ],
