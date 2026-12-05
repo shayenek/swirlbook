@@ -115,7 +115,7 @@ function indexPage() {
         <button class="filter" type="button" data-filter="fruit">Owocowe <span>${fruit}</span></button>
       </div>
       <div class="recipe-grid" id="recipe-grid">
-      ${iceRecipes.map(card).join('\n      ')}
+      ${ranked.map(card).join('\n      ')}
       </div>
       <p class="empty" id="empty" hidden>Nie ma takiego smaku. Spróbuj innej nazwy.</p>
     </section>
