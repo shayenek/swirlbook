@@ -343,6 +343,7 @@ export const recipes = [
     tag: 'Pralinki Milka',
     type: 'cream',
     score: 9,
+    estimatedKcalPer100: 190,
     programs: ['Soft Serve', 'Ice Cream', 'Re-spin'],
     mode: 'Soft Serve / Ice Cream + Re-spin',
     lede: 'Mleczno-czekoladowe lody z pralinkami Milka i nutą orzechową.',

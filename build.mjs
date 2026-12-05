@@ -54,6 +54,7 @@ const footer = `<footer class="footer">${brand}<p>Osobisty notatnik przepisów</
 function card(r, i) {
   const isOther = r.category === 'other';
   const nutrition = nutritionFor(r.slug);
+  const kcalPer100 = nutrition?.per100.kcal ?? r.estimatedKcalPer100;
   const keywords = [r.name, r.title, r.tag, typeLabel[r.type] ?? '', ...r.ingredients.map((x) => x[1])].join(' ').toLocaleLowerCase('pl');
   return `<a class="recipe-card${!isOther && r.score === null ? ' is-pending' : ''}" href="/przepis/${r.slug}" data-type="${r.type ?? 'other'}" data-name="${esc(keywords)}">
         <span class="card-art"><img src="/img/${r.slug}.svg" alt="" width="800" height="600" loading="${i < 3 ? 'eager' : 'lazy'}"></span>
@@ -61,7 +62,7 @@ function card(r, i) {
           <span class="card-top"><span class="card-tag">${esc(r.tag)}</span>${isOther ? '' : scoreHtml(r)}</span>
           <span class="card-title">${esc(r.name)}</span>
           <span class="card-lede">${esc(r.lede)}</span>
-${nutrition ? `          <span class="card-nutrition">≈ ${Math.round(nutrition.per100.kcal)} kcal / 100 g</span>\n` : ''}
+${kcalPer100 != null ? `          <span class="card-nutrition">≈ ${Math.round(kcalPer100)} kcal / 100 g</span>\n` : ''}
           <span class="card-foot"><span>${esc(isOther ? r.duration : r.mode)}</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>`;
