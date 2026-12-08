@@ -15,6 +15,8 @@ const rated = iceRecipes.filter((r) => r.score !== null);
 const average = num(Math.round((rated.reduce((a, r) => a + r.score, 0) / rated.length) * 100) / 100);
 const typeLabel = { cream: 'Kremowe', fruit: 'Owocowe' };
 const ranked = [...iceRecipes].sort((a, b) => (b.score ?? -1) - (a.score ?? -1));
+// Miejsce w rankingu z ocen; równe oceny dzielą miejsce (8, 8 → 03, 03, potem 05).
+const rankOf = (r) => (r.score === null ? '—' : String(rated.filter((x) => x.score > r.score).length + 1).padStart(2, '0'));
 
 const scoreText = (r) => (r.score === null ? 'Do oceny' : `${num(r.score)}/10`);
 const scoreHtml = (r) => (r.score === null
@@ -34,9 +36,8 @@ function page({ title, description, body, bodyClass = '' }) {
   <meta name="description" content="${esc(description)}">
   <title>${esc(title)}</title>
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="${bodyClass}">
@@ -54,8 +55,8 @@ const footer = `<footer class="footer">${brand}<p>Osobisty notatnik przepisów</
 function card(r, i) {
   const isOther = r.category === 'other';
   const nutrition = nutritionFor(r.slug);
-  const kcalPer100 = nutrition?.per100.kcal ?? r.estimatedKcalPer100;
-  const keywords = [r.name, r.title, r.tag, typeLabel[r.type] ?? '', ...r.ingredients.map((x) => x[1])].join(' ').toLocaleLowerCase('pl');
+  const kcalPer100 = nutrition?.per100.kcal;
+  const keywords = [r.name, r.title, r.tag, typeLabel[r.type] ?? '', ...r.ingredients.map((x) => x[1])].join(' ');
   return `<a class="recipe-card${!isOther && r.score === null ? ' is-pending' : ''}" href="/przepis/${r.slug}" data-type="${r.type ?? 'other'}" data-name="${esc(keywords)}">
         <span class="card-art"><img src="/img/${r.slug}.svg" alt="" width="800" height="600" loading="${i < 3 ? 'eager' : 'lazy'}"></span>
         <span class="card-body">
@@ -100,7 +101,7 @@ function indexPage() {
         </dl>
       </div>
       <a class="hero-art" href="/przepis/${best.slug}">
-        <img src="/img/${best.slug}.svg" alt="Ilustracja: lody kakaowe w miseczce z wisienką" width="800" height="600">
+        <img src="/img/${best.slug}.svg" alt="Ilustracja: ${esc(best.name)}" width="800" height="600">
         <span class="hero-badge">Nr 1 · ${scoreText(best)}</span>
       </a>
     </section>
@@ -128,7 +129,7 @@ function indexPage() {
       </div>
       <ol class="rank">
         ${ranked.map((r) => `<li><a class="rank-row${r === best ? ' is-best' : ''}${r.score === null ? ' is-pending' : ''}" href="/przepis/${r.slug}">
-          <span class="rank-no">${r.rank}</span>
+          <span class="rank-no">${rankOf(r)}</span>
           <img class="rank-thumb" src="/img/${r.slug}.svg" alt="" width="800" height="600" loading="lazy">
           <span class="rank-name">${esc(r.name)}${r.kicker ? ` <small>${esc(r.kicker)}</small>` : ''}</span>
           ${scoreHtml(r)}
@@ -153,11 +154,13 @@ function indexPage() {
     <section class="section other-section" id="panel-inne-przepisy" role="tabpanel" aria-labelledby="tab-inne-przepisy" hidden>
       <div class="section-head">
         <div><p class="eyebrow">Z domowej kuchni</p><h1>Inne przepisy</h1></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search-other" type="search" placeholder="Szukaj przepisu lub składnika" aria-label="Szukaj przepisu"></label>
       </div>
       <p class="other-intro">Sprawdzone przepisy poza lodami, z dokładnymi proporcjami i krokami.</p>
       <div class="recipe-grid">
         ${otherRecipes.map(card).join('\n        ')}
       </div>
+      <p class="empty" id="empty-other" hidden>Nie ma takiego przepisu. Spróbuj innej nazwy.</p>
     </section>
   </main>
   ${footer}`;
@@ -222,7 +225,7 @@ ${nutritionBlock(r)}
         <h2>${esc(r.ingredientsTitle ?? 'Składniki')}</h2>
         <ul class="ing-list">
           ${r.ingredients.map(([amount, item]) => `<li${tick}><span class="ing-amount">${esc(amount)}</span><span class="ing-item">${esc(item)}</span></li>`).join('\n          ')}
-        </ul>${interactive ? '\n        <p class="hint">Dotknij składnika lub kroku, żeby go odhaczyć.</p>' : ''}
+        </ul>${interactive ? '\n        <p class="hint">Dotknij składnika lub kroku, żeby go odhaczyć. Odhaczenia zostają po odświeżeniu strony.</p>' : ''}
       </section>
       <section class="method">
         <h2>Przygotowanie</h2>
@@ -253,6 +256,7 @@ function recipePage(r, i) {
     ${recipeBlock(r, i)}
     <div class="tools">
       <button class="button-ghost" type="button" data-wake hidden>Nie wygaszaj ekranu</button>
+      <button class="button-ghost" type="button" data-reset-ticks hidden>Wyczyść odhaczenia</button>
       <button class="button-ghost" type="button" data-print>Drukuj przepis</button>
     </div>
     ${categoryRecipes.length > 1 ? `<nav class="pager" aria-label="Pozostałe przepisy w kategorii">

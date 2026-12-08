@@ -17,6 +17,10 @@ const foods = {
   alpro: { kcal: 111, protein: 0.6, fat: 6.3, carbs: 12.4, sugars: 8.4 },
   raspberry: { kcal: 52, protein: 1.2, fat: 0.7, carbs: 5.4, sugars: 4.4 },
   kinder: { kcal: 566, protein: 8.7, fat: 35, carbs: 53.5, sugars: 53.3 },
+  milkaPralines: { kcal: 554, protein: 6.1, fat: 35, carbs: 53, sugars: 51 },
+  espresso: { kcal: 9, protein: 0.1, fat: 0.2, carbs: 1.7, sugars: 0 },
+  peanutButter: { kcal: 600, protein: 26, fat: 49, carbs: 13, sugars: 4.5 },
+  milkChocolate: { kcal: 530, protein: 6.3, fat: 29.5, carbs: 59, sugars: 58 },
 };
 
 // Ilości do obliczeń, niezależne od treści i historii przepisów.
@@ -32,6 +36,9 @@ const amounts = {
   jogurtowe: [['alpro', 340], ['milk', 80], ['condensed', 30]],
   malinowe: [['strawberry', 160], ['raspberry', 100], ['milk', 90], ['cream36', 60], ['condensed', 80]],
   kinder: [['kinder', 150], ['milk', 320], ['cream36', 20]],
+  'milka-pralines': [['milkaPralines', 110], ['milk', 345], ['condensed', 35]],
+  'caffe-latte': [['milk', 240], ['espresso', 60], ['cream36', 60], ['condensed', 130]],
+  'reeses-style': [['milk', 280], ['peanutButter', 70], ['condensed', 110], ['cocoa', 20], ['cream36', 10]],
 };
 
 const assumptions = {
@@ -45,6 +52,9 @@ const assumptions = {
   jogurtowe: 'Ustalona receptura; faktycznie użyte proporcje niepotwierdzone. Dane Alpro z odpowiednika o tym samym smaku.',
   malinowe: 'Masa i wartości zakładają zachowanie całego soku z owoców; przetarcie przez sito je zmieni.',
   kinder: 'Sól pominięta.',
+  'milka-pralines': 'Pralinki Milka według etykiety bombonierki 110 g z Open Food Facts; sól pominięta.',
+  'caffe-latte': 'Espresso według USDA (prawie bez kalorii); sól pominięta.',
+  'reeses-style': 'Wersja podstawowa bez dodatków Deluxe (czekolada i KFD Crunchy dodają około 250 kcal). Masło orzechowe przyjęto jako typowe 100% orzeszków, bez potwierdzonej etykiety; sól pominięta.',
 };
 
 export function nutritionFor(slug) {

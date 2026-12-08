@@ -335,3 +335,13 @@ button { font: inherit; }
   [data-tick].is-done { opacity: 1; }
   .book .recipe { break-after: page; border: 0; margin: 0; padding: 0; }
 }
+
+/* Poprawki: cyfry w kółkach kroków (Playfair domyślnie ma cyfry nautyczne, które siedzą nisko) i pigułka „Do oceny”. */
+.steps li::before { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; line-height: 1; padding: 0; flex: none; }
+.score { font-variant-numeric: lining-nums; font-feature-settings: "lnum" 1; }
+.fact .score.pending { font-size: 17px; line-height: 1.2; padding: 7px 14px; max-width: 100%; }
+@media (max-width: 640px) {
+  .recipe-facts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .fact .score.pending { font-size: 15px; padding: 6px 12px; }
+  .fact-value { overflow-wrap: anywhere; }
+}

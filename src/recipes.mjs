@@ -1,10 +1,9 @@
 // Jedyne źródło treści książki. Po zmianie uruchom: node build.mjs
-// score: null oznacza przepis czekający na ocenę.
+// score: null oznacza przepis czekający na ocenę. Miejsce w rankingu liczy build.mjs.
 
 export const recipes = [
   {
     slug: 'kakaowe',
-    rank: '01',
     name: 'Kakaowe',
     title: 'Kakaowe',
     kicker: 'klasyk domu',
@@ -37,7 +36,6 @@ export const recipes = [
   },
   {
     slug: 'lotus',
-    rank: '03',
     name: 'Lotus Biscoff',
     title: 'Lotus Biscoff',
     tag: 'Krem ciasteczkowy',
@@ -65,7 +63,6 @@ export const recipes = [
   },
   {
     slug: 'truskawkowe',
-    rank: '03',
     name: 'Truskawkowe',
     title: 'Truskawkowe',
     tag: 'Owocowe',
@@ -90,7 +87,6 @@ export const recipes = [
   },
   {
     slug: 'oreo',
-    rank: '05',
     name: 'Waniliowe z Oreo',
     title: 'Waniliowe z Oreo',
     tag: 'Mix-in',
@@ -118,7 +114,6 @@ export const recipes = [
   },
   {
     slug: 'mango',
-    rank: '06',
     name: 'Mango & marakuja',
     title: 'Mango & marakuja Fruiti 2.0',
     tag: 'Owocowe · test 2.0',
@@ -146,7 +141,6 @@ export const recipes = [
   },
   {
     slug: 'wanilia',
-    rank: '07',
     name: 'Waniliowe',
     title: 'Waniliowe',
     tag: 'Baza',
@@ -172,7 +166,6 @@ export const recipes = [
   },
   {
     slug: 'nutella',
-    rank: '08',
     name: 'Nutella',
     title: 'Nutella',
     tag: 'Do dopracowania',
@@ -201,7 +194,6 @@ export const recipes = [
   },
   {
     slug: 'jogurtowe',
-    rank: '09',
     name: 'Alpro Stracciatella',
     title: 'Jogurtowe Alpro Stracciatella',
     tag: 'Roślinne',
@@ -227,7 +219,6 @@ export const recipes = [
   },
   {
     slug: 'malinowe',
-    rank: '—',
     name: 'Malinowo-truskawkowe',
     title: 'Malinowo-truskawkowe śmietankowe',
     tag: 'Nowy test',
@@ -254,7 +245,6 @@ export const recipes = [
   },
   {
     slug: 'kinder',
-    rank: '—',
     name: 'Kinder Chocolate',
     title: 'Kinder Chocolate Soft Serve 1.2',
     tag: 'Nowy test',
@@ -280,7 +270,6 @@ export const recipes = [
   },
   {
     slug: 'caffe-latte',
-    rank: '—',
     name: 'Caffè Latte 1.1',
     title: 'Caffè Latte 1.1',
     tag: 'Espresso',
@@ -307,7 +296,6 @@ export const recipes = [
   },
   {
     slug: 'reeses-style',
-    rank: '—',
     name: "Reese's Style 1.2",
     title: "Reese's Style 1.2",
     tag: 'Masło orzechowe i kakao',
@@ -337,13 +325,11 @@ export const recipes = [
   },
   {
     slug: 'milka-pralines',
-    rank: '02',
     name: 'Milka Pralines 1.1',
     title: 'Milka Pralines 1.1',
     tag: 'Pralinki Milka',
     type: 'cream',
     score: 9,
-    estimatedKcalPer100: 190,
     programs: ['Soft Serve', 'Ice Cream', 'Re-spin'],
     mode: 'Soft Serve / Ice Cream + Re-spin',
     lede: 'Mleczno-czekoladowe lody z pralinkami Milka i nutą orzechową.',
