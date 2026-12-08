@@ -8,9 +8,8 @@
   <meta name="description" content="Osobista książka lodów i innych przepisów.">
   <title>Przepisomania — lody i inne przepisy</title>
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/rP2Hp2ywxg089UriCZOIHTWEBlw.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body class="">
@@ -42,7 +41,7 @@
         </dl>
       </div>
       <a class="hero-art" href="/przepis/kakaowe">
-        <img src="/img/kakaowe.svg" alt="Ilustracja: lody kakaowe w miseczce z wisienką" width="800" height="600">
+        <img src="/img/kakaowe.svg" alt="Ilustracja: Kakaowe" width="800" height="600">
         <span class="hero-badge">Nr 1 · 10/10</span>
       </a>
     </section>
@@ -58,7 +57,7 @@
         <button class="filter" type="button" data-filter="fruit">Owocowe <span>3</span></button>
       </div>
       <div class="recipe-grid" id="recipe-grid">
-      <a class="recipe-card" href="/przepis/kakaowe" data-type="cream" data-name="kakaowe kakaowe pewny faworyt kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego kakao naturalnego niesłodzonego soli">
+      <a class="recipe-card" href="/przepis/kakaowe" data-type="cream" data-name="Kakaowe Kakaowe Pewny faworyt Kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego kakao naturalnego niesłodzonego soli">
         <span class="card-art"><img src="/img/kakaowe.svg" alt="" width="800" height="600" loading="eager"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Pewny faworyt</span><span class="score">10<small>/10</small></span></span>
@@ -69,7 +68,7 @@
           <span class="card-foot"><span>Ice Cream + Re-spin</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/milka-pralines" data-type="cream" data-name="milka pralines 1.1 milka pralines 1.1 pralinki milka kremowe pralinek milka mleka 3,2% mleka skondensowanego słodzonego soli">
+      <a class="recipe-card" href="/przepis/milka-pralines" data-type="cream" data-name="Milka Pralines 1.1 Milka Pralines 1.1 Pralinki Milka Kremowe pralinek Milka mleka 3,2% mleka skondensowanego słodzonego soli">
         <span class="card-art"><img src="/img/milka-pralines.svg" alt="" width="800" height="600" loading="eager"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Pralinki Milka</span><span class="score">9<small>/10</small></span></span>
@@ -80,7 +79,7 @@
           <span class="card-foot"><span>Soft Serve / Ice Cream + Re-spin</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/lotus" data-type="cream" data-name="lotus biscoff lotus biscoff krem ciasteczkowy kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego kremu lotus biscoff soli">
+      <a class="recipe-card" href="/przepis/lotus" data-type="cream" data-name="Lotus Biscoff Lotus Biscoff Krem ciasteczkowy Kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego kremu Lotus Biscoff soli">
         <span class="card-art"><img src="/img/lotus.svg" alt="" width="800" height="600" loading="eager"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Krem ciasteczkowy</span><span class="score">8<small>/10</small></span></span>
@@ -91,7 +90,7 @@
           <span class="card-foot"><span>Gelato</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/truskawkowe" data-type="fruit" data-name="truskawkowe truskawkowe owocowe owocowe mrożonych truskawek mleka 3,2% cukru pudru soku z cytryny">
+      <a class="recipe-card" href="/przepis/truskawkowe" data-type="fruit" data-name="Truskawkowe Truskawkowe Owocowe Owocowe mrożonych truskawek mleka 3,2% cukru pudru soku z cytryny">
         <span class="card-art"><img src="/img/truskawkowe.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Owocowe</span><span class="score">8<small>/10</small></span></span>
@@ -102,7 +101,7 @@
           <span class="card-foot"><span>Fruiti</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/oreo" data-type="cream" data-name="waniliowe z oreo waniliowe z oreo mix-in kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego skoncentrowanego aromatu waniliowego pokruszone oreo — dokładna ilość niepotwierdzona">
+      <a class="recipe-card" href="/przepis/oreo" data-type="cream" data-name="Waniliowe z Oreo Waniliowe z Oreo Mix-in Kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego skoncentrowanego aromatu waniliowego pokruszone Oreo — dokładna ilość niepotwierdzona">
         <span class="card-art"><img src="/img/oreo.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Mix-in</span><span class="score">7,5<small>/10</small></span></span>
@@ -113,7 +112,7 @@
           <span class="card-foot"><span>Ice Cream + Mix-in</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/mango" data-type="fruit" data-name="mango &amp; marakuja mango &amp; marakuja fruiti 2.0 owocowe · test 2.0 owocowe odsączonego mango z puszki przecieru z marakui 90% (z 10% zagęszczonego soku winogronowego) mleczka kokosowego suree 17% syropu z agawy ekstraktu waniliowego">
+      <a class="recipe-card" href="/przepis/mango" data-type="fruit" data-name="Mango &amp; marakuja Mango &amp; marakuja Fruiti 2.0 Owocowe · test 2.0 Owocowe odsączonego mango z puszki przecieru z marakui 90% (z 10% zagęszczonego soku winogronowego) mleczka kokosowego Suree 17% syropu z agawy ekstraktu waniliowego">
         <span class="card-art"><img src="/img/mango.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Owocowe · test 2.0</span><span class="score">7<small>/10</small></span></span>
@@ -124,7 +123,7 @@
           <span class="card-foot"><span>Fruiti</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/wanilia" data-type="cream" data-name="waniliowe waniliowe baza kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego skoncentrowanego aromatu waniliowego">
+      <a class="recipe-card" href="/przepis/wanilia" data-type="cream" data-name="Waniliowe Waniliowe Baza Kremowe mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego skoncentrowanego aromatu waniliowego">
         <span class="card-art"><img src="/img/wanilia.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Baza</span><span class="score">6,5<small>/10</small></span></span>
@@ -135,7 +134,7 @@
           <span class="card-foot"><span>Ice Cream</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/nutella" data-type="cream" data-name="nutella nutella do dopracowania kremowe nutelli mleka 3,2% śmietanki 30–36% kakao soli">
+      <a class="recipe-card" href="/przepis/nutella" data-type="cream" data-name="Nutella Nutella Do dopracowania Kremowe Nutelli mleka 3,2% śmietanki 30–36% kakao soli">
         <span class="card-art"><img src="/img/nutella.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Do dopracowania</span><span class="score">6<small>/10</small></span></span>
@@ -146,7 +145,7 @@
           <span class="card-foot"><span>Ice Cream*</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card" href="/przepis/jogurtowe" data-type="cream" data-name="alpro stracciatella jogurtowe alpro stracciatella roślinne kremowe alpro coconut stracciatella mleka 3,2% mleka skondensowanego słodzonego">
+      <a class="recipe-card" href="/przepis/jogurtowe" data-type="cream" data-name="Alpro Stracciatella Jogurtowe Alpro Stracciatella Roślinne Kremowe Alpro Coconut Stracciatella mleka 3,2% mleka skondensowanego słodzonego">
         <span class="card-art"><img src="/img/jogurtowe.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Roślinne</span><span class="score">5<small>/10</small></span></span>
@@ -157,7 +156,7 @@
           <span class="card-foot"><span>Frozen Yogurt</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card is-pending" href="/przepis/malinowe" data-type="fruit" data-name="malinowo-truskawkowe malinowo-truskawkowe śmietankowe nowy test owocowe mrożonych truskawek mrożonych malin mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego">
+      <a class="recipe-card is-pending" href="/przepis/malinowe" data-type="fruit" data-name="Malinowo-truskawkowe Malinowo-truskawkowe śmietankowe Nowy test Owocowe mrożonych truskawek mrożonych malin mleka 3,2% śmietanki 36% mleka skondensowanego słodzonego">
         <span class="card-art"><img src="/img/malinowe.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Nowy test</span><span class="score pending">Do oceny</span></span>
@@ -168,7 +167,7 @@
           <span class="card-foot"><span>Ice Cream</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card is-pending" href="/przepis/kinder" data-type="cream" data-name="kinder chocolate kinder chocolate soft serve 1.2 nowy test kremowe kinder chocolate mleka 3,2% śmietanki 36% soli">
+      <a class="recipe-card is-pending" href="/przepis/kinder" data-type="cream" data-name="Kinder Chocolate Kinder Chocolate Soft Serve 1.2 Nowy test Kremowe Kinder Chocolate mleka 3,2% śmietanki 36% soli">
         <span class="card-art"><img src="/img/kinder.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Nowy test</span><span class="score pending">Do oceny</span></span>
@@ -179,22 +178,24 @@
           <span class="card-foot"><span>Ice Cream</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card is-pending" href="/przepis/caffe-latte" data-type="cream" data-name="caffè latte 1.1 caffè latte 1.1 espresso kremowe mleka 3,2% mocnego espresso śmietanki 36% mleka skondensowanego słodzonego soli">
+      <a class="recipe-card is-pending" href="/przepis/caffe-latte" data-type="cream" data-name="Caffè Latte 1.1 Caffè Latte 1.1 Espresso Kremowe mleka 3,2% mocnego espresso śmietanki 36% mleka skondensowanego słodzonego soli">
         <span class="card-art"><img src="/img/caffe-latte.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Espresso</span><span class="score pending">Do oceny</span></span>
           <span class="card-title">Caffè Latte 1.1</span>
           <span class="card-lede">Mleczne lody na mocnym espresso, bez mleka w proszku.</span>
+          <span class="card-nutrition">≈ 158 kcal / 100 g</span>
 
           <span class="card-foot"><span>Soft Serve / Ice Cream</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
       </a>
-      <a class="recipe-card is-pending" href="/przepis/reeses-style" data-type="cream" data-name="reese's style 1.2 reese's style 1.2 masło orzechowe i kakao kremowe mleka 3,2% masła z orzeszków ziemnych z biedronki (100% orzeszków, 16% kawałków) mleka skondensowanego słodzonego kakao śmietanki 36% soli mlecznej czekolady (deluxe) masła kfd crunchy (deluxe)">
+      <a class="recipe-card is-pending" href="/przepis/reeses-style" data-type="cream" data-name="Reese's Style 1.2 Reese's Style 1.2 Masło orzechowe i kakao Kremowe mleka 3,2% masła z orzeszków ziemnych z Biedronki (100% orzeszków, 16% kawałków) mleka skondensowanego słodzonego kakao śmietanki 36% soli mlecznej czekolady (Deluxe) masła KFD Crunchy (Deluxe)">
         <span class="card-art"><img src="/img/reeses-style.svg" alt="" width="800" height="600" loading="lazy"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Masło orzechowe i kakao</span><span class="score pending">Do oceny</span></span>
           <span class="card-title">Reese's Style 1.2</span>
           <span class="card-lede">Kakaowa baza z masłem z orzeszków ziemnych. Wariant Deluxe dodaje mleczną czekoladę i orzechowe smugi.</span>
+          <span class="card-nutrition">≈ 209 kcal / 100 g</span>
 
           <span class="card-foot"><span>Scoop / Ice Cream</span><span class="card-go">Otwórz przepis <span aria-hidden="true">→</span></span></span>
         </span>
@@ -311,10 +312,11 @@
     <section class="section other-section" id="panel-inne-przepisy" role="tabpanel" aria-labelledby="tab-inne-przepisy" hidden>
       <div class="section-head">
         <div><p class="eyebrow">Z domowej kuchni</p><h1>Inne przepisy</h1></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search-other" type="search" placeholder="Szukaj przepisu lub składnika" aria-label="Szukaj przepisu"></label>
       </div>
       <p class="other-intro">Sprawdzone przepisy poza lodami, z dokładnymi proporcjami i krokami.</p>
       <div class="recipe-grid">
-        <a class="recipe-card" href="/przepis/rosol" data-type="other" data-name="rosół z kurczaka i wołowiny rosół z kurczaka, wołowiny i pieczonych warzyw domowy rosół  surowego całego kurczaka wolnorosnącego surowej porcji rosołowej wołowej zimnej wody marchewki korzenia pietruszki selera korzeniowego cebula pora czosnku liście laurowe ziela angielskiego pieprzu suszonego lubczyku soli na początek; potem do smaku">
+        <a class="recipe-card" href="/przepis/rosol" data-type="other" data-name="Rosół z kurczaka i wołowiny Rosół z kurczaka, wołowiny i pieczonych warzyw Domowy rosół  surowego całego kurczaka wolnorosnącego surowej porcji rosołowej wołowej zimnej wody marchewki korzenia pietruszki selera korzeniowego cebula pora czosnku liście laurowe ziela angielskiego pieprzu suszonego lubczyku soli na początek; potem do smaku">
         <span class="card-art"><img src="/img/rosol.svg" alt="" width="800" height="600" loading="eager"></span>
         <span class="card-body">
           <span class="card-top"><span class="card-tag">Domowy rosół</span></span>
@@ -325,6 +327,7 @@
         </span>
       </a>
       </div>
+      <p class="empty" id="empty-other" hidden>Nie ma takiego przepisu. Spróbuj innej nazwy.</p>
     </section>
   </main>
   <footer class="footer"><a class="brand" href="/" aria-label="Przepisomania, strona główna"><img class="brand-logo" src="/logo.svg" alt="" width="36" height="36"><span>Przepiso<em>mania</em></span></a><p>Osobisty notatnik przepisów</p></footer>
